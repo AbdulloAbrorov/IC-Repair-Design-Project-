@@ -1,0 +1,45 @@
+.primary {
+  font-family: Nunito Sans;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 136%;
+  color: var(--main-color);
+  max-width: 340px;
+}
+p span {
+  font-family: Nunito Sans;
+  display: block;
+  max-width: 280px;
+  font-weight: 400;
+}
+
+
+.secondary {
+font-family: Nunito Sans;
+font-weight: 400;
+font-size: 11px;
+line-height: 158%;
+text-align: center;
+max-width: 311px;
+color: var(--main-color);
+
+}
+
+/* 
+"muted" | "highlight" | "caption"; */
+
+@media screen and (min-width: 1256px) {
+  .primary {
+    max-width: 480px;
+    font-size: 22px;
+    line-height: 164%;
+  }
+
+  p span {
+ display: inline;
+  max-width: none;
+
+  
+}
+
+}

@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Yeseva+One&display=swap");
+@import url("./shared/ui/style/var.css");
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --color-main: #ffffff;
+  --color-secondary1: #e3b873;
+  --color-text: #363636;
+  --color-secondary-text: #959595;
+  --color-title: #181818;
+  --color-bg-block: #131313;
+
+  --font-nunito: Nunito Sans;
+  --font-yeseva: Yeseva One;
+
+  --breakpoint-lg: 1200px;
+}
+
+.swiper-pagination-bullet-active {
+  @apply bg-main scale-125;
+}
+
+*,
+::after,
+::before {
+  box-sizing: border-box;
+}
+body {
+  font-family: Nunito Sans;
+  font-weight: 400;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  color: #853e3e;
+}
+
+ul {
+  list-style: none;
+}
+
+input,
+textarea,
+select {
+  background-color: transparent;
+}
+
+input::-ms-clear {
+  display: none;
+}
+
+input:focus,
+input:active,
+button:focus,
+button:active {
+  outline: none;
+}
+
+label {
+  cursor: pointer;
+}
+
+.container {
+  max-width: 375px;
+  margin: 0 auto;
+}
+
+@media screen and (min-width: 1256px) {
+  .container {
+    max-width: 1256px;
+  }
+}

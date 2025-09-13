@@ -1,0 +1,59 @@
+.banner {
+  background-image: linear-gradient(#000000b2),
+    url(../../shared/imges/bg-mobile.png);
+  width: 100%;
+  background-repeat: no-repeat;
+}
+.bannerMain {
+  padding: 85px 18px 61px;
+}
+
+.bannerMain h1 {
+  font-family: Yeseva One;
+  font-weight: 400;
+  font-size: 23px;
+  line-height: 133%;
+  text-transform: uppercase;
+  color: var(--main-color);
+  margin-bottom: 16px;
+}
+
+.bannerMain h1 span {
+  color: var(--secondary-color);
+  font-family: Yeseva One;
+}
+
+.bannerBtn {
+  display: flex;
+  flex-direction: column;
+  row-gap: 26px;
+  margin-top: 42px;
+}
+
+@media screen and (min-width: 1256px) {
+  .sectionBanner {
+    background-image: linear-gradient(#000000b2),
+      url(../../shared/imges/bgBaner.png);
+    width: 100%;
+    background-repeat: no-repeat;
+  }
+  .banner {
+    background-image: none;
+  }
+
+  .bannerMain {
+    padding: 170px 42px 190px;
+    max-width: 600px;
+  }
+
+  .bannerMain h1 {
+    font-size: 40px;
+    margin-top: 20px;
+  }
+
+  .bannerBtn {
+    flex-direction: row;
+    column-gap: 20px;
+    margin-top: 42px;
+  }
+}
